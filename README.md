@@ -1,10 +1,14 @@
-# WeatherNow 🌤️
+# WEATHER-APPLICATION 🌤️
 
 WeatherNow is a simple weather application built with **React + Vite** and deployed on **Render**.  
 It fetches real-time weather data using the **OpenWeather API**.
 
+---
+
 ## 🔗 Live Demo
 👉 [WeatherNow on Render](https://weathernow-r0nm.onrender.com/)
+
+---
 
 ## ✨ Features
 - 🌍 Search weather by city name  
@@ -12,8 +16,16 @@ It fetches real-time weather data using the **OpenWeather API**.
 - ☁️ Shows weather description (e.g., clear sky, rain, clouds)  
 - ❌ Handles invalid city input gracefully  
 
+---
+
 ## 🛠️ Tech Stack
 - **React + Vite** (Frontend framework)  
 - **Material UI** (UI components)  
 - **OpenWeather API** (Weather data provider)  
-- **Render** (Hosting)
+- **Render** (Hosting)  
+
+---
+
+## 📸 Screenshot  
+
+![Weather App Screenshot](Screenshot%202025-09-05%20151509.png)  
